@@ -1,0 +1,4 @@
+1,Espresso,2.50,yes
+2,Latte,3.50,yes
+3,Matcha,4.00,yes
+4,Croissant,2.80,yes
